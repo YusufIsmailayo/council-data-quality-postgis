@@ -1,0 +1,7 @@
+# Raw data payloads are not committed; data/bronze/manifest.json is (URLs + SHA-256).
+data/bronze/**
+!data/bronze/manifest.json
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/

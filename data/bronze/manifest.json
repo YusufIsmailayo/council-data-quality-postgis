@@ -1,0 +1,154 @@
+{
+  "created_at": "2026-11-04T22:42:00+00:00",
+  "files": [
+    {
+      "path": "fsa/authorities.json",
+      "kind": "fsa_authorities",
+      "source_url": "https://api.ratings.food.gov.uk/Authorities",
+      "sha256": "1a37fad2e45d1bc3479eb1f33166af50ef14e05a985b3c0e28c82407c28e76bf",
+      "bytes": 194421,
+      "retrieved_at": "2026-11-04T22:36:32+00:00"
+    },
+    {
+      "path": "fsa/FHRS900en-GB.xml",
+      "kind": "fsa_establishments",
+      "source_url": "https://ratings.food.gov.uk/api/open-data-files/FHRS900en-GB.xml",
+      "sha256": "d137f2bac4e34dd1d049688c33c769b56695f73766f330eeb847d86253d4356c",
+      "bytes": 1388681,
+      "retrieved_at": "2026-11-04T22:36:33+00:00",
+      "la_code": "900"
+    },
+    {
+      "path": "fsa/FHRS708en-GB.xml",
+      "kind": "fsa_establishments",
+      "source_url": "https://ratings.food.gov.uk/api/open-data-files/FHRS708en-GB.xml",
+      "sha256": "d25dc30f44abdd32d001e33503412121209a8568079478fc153462e524f08941",
+      "bytes": 3125821,
+      "retrieved_at": "2026-11-04T22:36:34+00:00",
+      "la_code": "708"
+    },
+    {
+      "path": "fsa/FHRS436en-GB.xml",
+      "kind": "fsa_establishments",
+      "source_url": "https://ratings.food.gov.uk/api/open-data-files/FHRS436en-GB.xml",
+      "sha256": "aa5dd241f7542934e0d5b0b78cb1a7fc6fb4c2411284292799cf17717f69ccee",
+      "bytes": 2253830,
+      "retrieved_at": "2026-11-04T22:36:34+00:00",
+      "la_code": "436"
+    },
+    {
+      "path": "fsa/FHRS291en-GB.xml",
+      "kind": "fsa_establishments",
+      "source_url": "https://ratings.food.gov.uk/api/open-data-files/FHRS291en-GB.xml",
+      "sha256": "3c8c2773307dffe50caae2cc013c27923e97638ba208c6e7d642701d6e86c064",
+      "bytes": 756481,
+      "retrieved_at": "2026-11-04T22:36:34+00:00",
+      "la_code": "291"
+    },
+    {
+      "path": "fsa/FHRS292en-GB.xml",
+      "kind": "fsa_establishments",
+      "source_url": "https://ratings.food.gov.uk/api/open-data-files/FHRS292en-GB.xml",
+      "sha256": "b66e8b720622cc9b8afddc4b18604f76c36059d7b572d76d22c51b763e26d182",
+      "bytes": 1119590,
+      "retrieved_at": "2026-11-04T22:36:34+00:00",
+      "la_code": "292"
+    },
+    {
+      "path": "ons/lad_dec2024_bfc.geojson",
+      "kind": "ons_lad_boundaries",
+      "source_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/Local_Authority_Districts_December_2024_Boundaries_UK_BFC/FeatureServer/0/query?where=1%3D1&geometry=-3.6%2C52.2%2C-1.5%2C53.2&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=LAD24CD%2CLAD24NM&outSR=4326&f=geojson",
+      "sha256": "49d683720fccd0b99f88c640fd2e99d201792f805178c53b6ee2b1ec719d8a23",
+      "bytes": 26998612,
+      "retrieved_at": "2026-11-04T22:37:19+00:00"
+    },
+    {
+      "path": "ons/onspd/batch_000.json",
+      "kind": "onspd_batch",
+      "source_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/ONSPD_Online_latest_Postcode_Centroids/FeatureServer/0/query",
+      "sha256": "11ed853ba5dc8408da23e204e2544469951ea6a919c5aa1797fbf369f021b910",
+      "bytes": 88313,
+      "retrieved_at": "2026-11-04T22:37:54+00:00",
+      "requested_postcodes": 500,
+      "returned_rows": 497,
+      "request_where": "PCDS IN (<500 postcodes from the FSA files>)"
+    },
+    {
+      "path": "ons/onspd/batch_001.json",
+      "kind": "onspd_batch",
+      "source_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/ONSPD_Online_latest_Postcode_Centroids/FeatureServer/0/query",
+      "sha256": "524de8ddb76b1f51d373af3437e4b2d267c07aee49affa4a046e8bb17188d13f",
+      "bytes": 88712,
+      "retrieved_at": "2026-11-04T22:38:29+00:00",
+      "requested_postcodes": 500,
+      "returned_rows": 500,
+      "request_where": "PCDS IN (<500 postcodes from the FSA files>)"
+    },
+    {
+      "path": "ons/onspd/batch_002.json",
+      "kind": "onspd_batch",
+      "source_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/ONSPD_Online_latest_Postcode_Centroids/FeatureServer/0/query",
+      "sha256": "17083149b2795d8090a93fe769652a011e87f37bd141241391b581384cd6d4a6",
+      "bytes": 88317,
+      "retrieved_at": "2026-11-04T22:39:04+00:00",
+      "requested_postcodes": 500,
+      "returned_rows": 499,
+      "request_where": "PCDS IN (<500 postcodes from the FSA files>)"
+    },
+    {
+      "path": "ons/onspd/batch_003.json",
+      "kind": "onspd_batch",
+      "source_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/ONSPD_Online_latest_Postcode_Centroids/FeatureServer/0/query",
+      "sha256": "c073a6d60d8fe2db2be6325cb8cc2332156b0b90254ed00748cdaebf0463b421",
+      "bytes": 88215,
+      "retrieved_at": "2026-11-04T22:39:38+00:00",
+      "requested_postcodes": 500,
+      "returned_rows": 500,
+      "request_where": "PCDS IN (<500 postcodes from the FSA files>)"
+    },
+    {
+      "path": "ons/onspd/batch_004.json",
+      "kind": "onspd_batch",
+      "source_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/ONSPD_Online_latest_Postcode_Centroids/FeatureServer/0/query",
+      "sha256": "b2e61142d106e62871fd8182344969ed041ed9e42161c17a20b4efd2a0104c2d",
+      "bytes": 87825,
+      "retrieved_at": "2026-11-04T22:40:13+00:00",
+      "requested_postcodes": 500,
+      "returned_rows": 499,
+      "request_where": "PCDS IN (<500 postcodes from the FSA files>)"
+    },
+    {
+      "path": "ons/onspd/batch_005.json",
+      "kind": "onspd_batch",
+      "source_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/ONSPD_Online_latest_Postcode_Centroids/FeatureServer/0/query",
+      "sha256": "c0ac530b4e51a72944c36c1d826f92eb394e84dbeb59a4802a483b19723a5feb",
+      "bytes": 88591,
+      "retrieved_at": "2026-11-04T22:40:49+00:00",
+      "requested_postcodes": 500,
+      "returned_rows": 499,
+      "request_where": "PCDS IN (<500 postcodes from the FSA files>)"
+    },
+    {
+      "path": "ons/onspd/batch_006.json",
+      "kind": "onspd_batch",
+      "source_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/ONSPD_Online_latest_Postcode_Centroids/FeatureServer/0/query",
+      "sha256": "517595b507ae2f0b2fed5fab2d325b55cb946743038d4ec1a8a458668f47819e",
+      "bytes": 88529,
+      "retrieved_at": "2026-11-04T22:41:24+00:00",
+      "requested_postcodes": 500,
+      "returned_rows": 500,
+      "request_where": "PCDS IN (<500 postcodes from the FSA files>)"
+    },
+    {
+      "path": "ons/onspd/batch_007.json",
+      "kind": "onspd_batch",
+      "source_url": "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services/ONSPD_Online_latest_Postcode_Centroids/FeatureServer/0/query",
+      "sha256": "8d2afebbcf313ef5351898316fd01b69231d7a2ab03991d1b470b36c7652f765",
+      "bytes": 37806,
+      "retrieved_at": "2026-11-04T22:42:00+00:00",
+      "requested_postcodes": 209,
+      "returned_rows": 209,
+      "request_where": "PCDS IN (<209 postcodes from the FSA files>)"
+    }
+  ]
+}
