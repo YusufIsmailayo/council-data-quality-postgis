@@ -1,5 +1,7 @@
 # Council data quality in PostgreSQL + PostGIS
 
+[![tests](https://github.com/YusufIsmailayo/council-data-quality-postgis/actions/workflows/tests.yml/badge.svg)](https://github.com/YusufIsmailayo/council-data-quality-postgis/actions/workflows/tests.yml)
+
 A SQL-first Bronze/Silver/Gold pipeline that checks the Food Standards Agency's food hygiene ratings (FHRS) open data for **Telford & Wrekin** and its neighbours (Shropshire, Wolverhampton, South Staffordshire, Stafford). The question I wanted to answer is the one a council data team actually gets asked: *how many of these records would an officer need to fix, and of what kind?*
 
 The FHRS data is a good test because local authorities supply it from their own case-management systems. It has free-text business names and addresses, postcodes, coordinates and an authority on every record: the same mix of problems I've met in council data elsewhere.
@@ -147,6 +149,8 @@ python -m pipeline.run                  # download + full run (the ONSPD step ta
 python -m pipeline.run --skip-download  # re-run from the files in data/bronze/
 python -m pytest -q
 ```
+
+On GitHub, every push runs the SQL function tests (postcode, name and address rules, personal-data detection and match bands) against PostgreSQL 16 with PostGIS. The tests that need the full FSA and ONS load run locally only: the source files change daily, so a fresh download in CI wouldn't match the findings above.
 
 On Ubuntu, `apt install postgresql-16-postgis-3` instead of the `brew` lines. The connection string defaults to `dbname=council_dq`; set `DATABASE_URL` (any libpq connection string) to point elsewhere.
 
